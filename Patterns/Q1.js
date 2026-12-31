@@ -1,3 +1,8 @@
+
+// *****
+// *****
+// *****
+// *****
 function Q1(n){
     for(i=0;i<n;i++){
      let row =""
@@ -22,4 +27,133 @@ let row =""
 }
 }
 
-Q2(5)
+// Q2(5)
+
+
+
+function Q3(n){
+for (i=0;i<n;i++){
+  let row=""  
+    for(j=0;j<n;j++){
+     row+="* "
+     }
+     console.log(row)
+}
+
+}
+
+
+// Q3(5)
+
+
+function Q4(n){
+for (i=0;i<=n;i++){
+  let row=""  
+    for(j=0;j<i;j++){
+     row+="* "
+     }
+     console.log(row)
+}
+
+}
+
+
+// Q4(5)
+
+// In this cover string pattern number 
+// 1
+// 12
+// 123
+// 1234
+// 12345
+function Q5(n){
+for (i=1;i<=n;i++){
+  let row=""  
+    for(j=1;j<=i;j++){
+     row+=j+""
+     }
+     console.log(row)
+}
+
+}
+
+// Q5(5)
+
+// *****
+// ****
+// ***
+// **
+// *
+function Q6(n){
+for (i=1;i<=n;i++){
+  let row=""  
+    for(j=1;j<=n-(i-1);j++){
+     row+="*"
+     }
+     console.log(row)
+}
+
+}
+
+// Q6(5)
+
+// 12345
+// 1234
+// 123
+// 12
+// 1
+
+function Q7(n){
+for (i=1;i<=n;i++){
+  let row=""  
+    for(j=1;j<=n-(i-1);j++){
+     row+=j+""
+     }
+     console.log(row)
+}
+
+}
+
+// Q7(5)
+// =======
+// Q8 
+
+function Q8(n){
+    let k =1
+for (i=1;i<=n;i++){
+  let row =""
+    for(j=1;j<=n-i;j++){
+     row+=" "
+     }
+     for(j=1;j<=k;j++){
+     row+="*"
+     }
+  k+=2
+console.log(row)
+
+    }
+
+}
+
+Q8(5)
+
+
+
+//----optimise solution l------>>>>
+function OptimisedQ8(n) {
+    for (let i = 1; i <= n; i++) {
+        let row = "";
+        for (let j = 1; j <= n - i; j++) {
+            row += " ";
+        }
+        for (let k = 1; k <= (2 * i) - 1; k++) {
+            row += "*";
+        }
+        console.log(row);
+    }
+}
+
+OptimisedQ8(5)
+
+
+
