@@ -135,7 +135,7 @@ console.log(row)
 
 }
 
-Q8(5)
+// Q8(5)
 
 
 
@@ -153,7 +153,30 @@ function OptimisedQ8(n) {
     }
 }
 
-OptimisedQ8(5)
+// OptimisedQ8(5)
 
 
+function ReverseTriangle(n){
+let row=" "
+let k=2*n-1
+let tracki=0
+  for (i=0;i<n;i++){
+    row=" "
+    tracki=i
+  for(j=1;j<=k+i;j++){
+    // console.log(j)
+if(tracki>0){
+  row+=" "
+  tracki--
+}else{
+  row+="*"
+}
+  }
+  console.log(row)
 
+  k-=2
+  // console.log("K is ",k)
+}
+}
+
+ReverseTriangle(5)
