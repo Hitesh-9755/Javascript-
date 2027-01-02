@@ -179,4 +179,47 @@ if(tracki>0){
 }
 }
 
-ReverseTriangle(5)
+function BothSideTriangle(n){
+  let row =""
+  for(let i=1;i<=n*2-1;i++){
+    // k-=2
+// l-=2 
+    row=""
+ for (let j=1;j<=2*n;j++){
+  if (i<(2*n)/2){
+    if(j<=i){
+      row+="*"
+    }
+    else if(j>i &&j<=2*n-i){
+      row+=" "
+    }
+    else{
+      row+="*"
+    }
+  
+  }
+  else if (i==2*n/2){
+ row+="*" 
+  // l=n+1  
+}
+  else {
+ if(j<=(2*n-i)){
+  row+="*"
+ }
+ else if(j>(2*n-i) && j<=i){
+row+=" "
+
+}
+else{
+  row+="*"
+}
+
+  }
+ }
+console.log(row)
+  }
+
+}
+
+BothSideTriangle(3)
+// BothSideTriangle(3)
